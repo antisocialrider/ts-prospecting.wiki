@@ -1,0 +1,2 @@
+  * [**qb-core**](https://github.com/qbcore-framework/qb-core): Used for player management, item handling, and events.
+  * [**PolyZone**](https://github.com/mkafrin/PolyZone): Essential for defining and managing the various fishing zones (polygon, box, circle, combo zones).
